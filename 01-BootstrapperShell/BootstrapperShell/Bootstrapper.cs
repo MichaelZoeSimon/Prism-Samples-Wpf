@@ -15,7 +15,7 @@ namespace BootstrapperShell
 
         protected override void RegisterTypes(IContainerRegistry containerRegistry)
         {
-            
+            var assembly = GetType().Assembly;
         }
     }
 }
